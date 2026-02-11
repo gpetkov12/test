@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e">
+
+    <com.example.snakegame.SnakeGameView
+        android:id="@+id/gameView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="56dp" />
+
+    <TextView
+        android:id="@+id/scoreText"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:gravity="center"
+        android:text="Score: 0"
+        android:textColor="#4ecca3"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:background="#0f3460" />
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Start Game"
+        android:textSize="20sp"
+        android:backgroundTint="#4ecca3"
+        android:textColor="#1a1a2e"
+        android:paddingHorizontal="32dp"
+        android:paddingVertical="12dp" />
+
+</FrameLayout>
